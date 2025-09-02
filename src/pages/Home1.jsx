@@ -765,7 +765,6 @@ const Home1 = () => {
           transform: translateX(5px);
         }
 
-       .stats {
   background: var(--primary-color);
   color: #fff;
   padding: 40px 0;
